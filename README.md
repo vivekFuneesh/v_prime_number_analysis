@@ -73,11 +73,17 @@ When plotting $B_n$ and $R_n$ on a normalized X-axis (where each prime is 1 unit
 1. Consecutive gaps are rarely equal.
 2. There is a statistical "repulsion" where primes avoid repeating the same gap size immediately.
 
+![Chart](https://github.com/vivekFuneesh/v_prime_number_analysis/blob/00fb8e81c099ac460292926804ae9ff61a800ccf1b356430aefdb828139bdbc6/zigzag%20of%20gaps.png)
+
 ### The Gap Map (Vibration Map)
 A shift in perspective from viewing primes as a sequence of values $\to$ viewing them as a sequence of distances ($B_n$).
+![Chart](https://raw.githubusercontent.com/vivekFuneesh/v_prime_number_analysis/refs/heads/main/prime%20gap%20analysis%20using%20blue%20red%20dots.png)
 
-### The Noise vs. Signal
+The Noise vs. Signal
 The $n \ln n$ curve is the **Signal**; the zigzagging gaps ($B_n$) are the **Noise**. The Riemann Hypothesis is essentially a claim that this noise is bounded and balanced.
+![Chart](https://github.com/vivekFuneesh/v_prime_number_analysis/blob/05fbc0900dbc87606b76d4acf912be46d85cbdc9f066c2dcb2686c620839ef28/blue%20red%20dots%20for%201%20million%20primes.png)
+
+![Chart](https://github.com/vivekFuneesh/v_prime_number_analysis/blob/05fbc0900dbc87606b76d4acf912be46d85cbdc9f066c2dcb2686c620839ef28/connected%20blue%20red%20dots%201%20million%20primes.png)
 
 ### Telescoping Sums
 The mathematical property where intermediate prime values in a sum of gaps cancel each other out, leaving only the boundaries ($P_n - P_0$).
