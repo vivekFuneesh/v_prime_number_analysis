@@ -5,6 +5,8 @@ Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Intern
 
 ---
 
+So far I can say that, "In these 3 days of study it was found as - Prime numbers are not random, you just need to decompose them like a hacker or cryptographer". I have used certain principles applied in vid (github.com/vivekfuneesh/vid) to decompose a prime number into sequencer + randomizer and then decompose randomizer again on the basis of area coverage.. So far my conclusion along with gemma A.I. is that randomness is not there but this statement can be revoked at anytime in future. Though exciting but 🧐🥱 😴. 
+
 # The Anatomy of Prime Gaps: A Visual and Mathematical Study
 
 This repository documents a conceptual journey into the distribution of prime numbers, moving from simple values to the "vibrations" (gaps) that define their placement on the number line.
