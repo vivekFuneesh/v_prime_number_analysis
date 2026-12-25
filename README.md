@@ -127,3 +127,70 @@ By splitting the prime into these two parts, we can analyze the "bit-entropy" of
 *   **Bit-Position Anchors:** While primes grow in length, the **Randomizer** exhibits concentrated activity in the $2^1$ and $2^2$ bit-positions. 
 *   **The Sieve Effect:** The "Filtering" process of the Sieve of Eratosthenes effectively "kills" the $2^0$ (1s) bit in the randomizer for all primes $P_n > 3$, as the gaps $B_n$ must be even.
 *   **VId Correlation:** This suggests that the "Noise" in the prime sequence is not truly random, but is a **quantized oscillation** between a few specific binary states (e.g., `0010` $\leftrightarrow$ `0100` $\leftrightarrow$ `0110`).
+
+
+## 6. Multi-Base Representation (First 30 Primes)
+
+To investigate potential "anchor" bits or digit-shift patterns, the first 30 primes are represented in Base 2, 3, and 5.
+
+| Prime | Base 2 | Base 3 | Base 5 |
+| :--- | :--- | :--- | :--- |
+| 2 | 10 | 2 | 2 |
+| 3 | 11 | 10 | 3 |
+| 5 | 101 | 12 | 10 |
+| 7 | 111 | 21 | 12 |
+| 11 | 1011 | 102 | 21 |
+| 13 | 1101 | 111 | 23 |
+| 17 | 10001 | 122 | 32 |
+| 19 | 10011 | 201 | 34 |
+| 23 | 10111 | 212 | 43 |
+| 29 | 11101 | 1002 | 104 |
+| 31 | 11111 | 1011 | 111 |
+| 37 | 100101 | 1101 | 122 |
+| 41 | 101001 | 1112 | 131 |
+| 43 | 101011 | 1121 | 133 |
+| 47 | 101111 | 1202 | 142 |
+| 53 | 110101 | 1222 | 203 |
+| 59 | 111011 | 2012 | 214 |
+| 61 | 111101 | 2021 | 221 |
+| 67 | 1000011 | 2111 | 232 |
+| 71 | 1000111 | 2122 | 241 |
+| 73 | 1001001 | 2201 | 243 |
+| 79 | 1001111 | 2221 | 304 |
+| 83 | 1010011 | 10002 | 313 |
+| 89 | 1011001 | 10022 | 324 |
+| 97 | 1100001 | 10121 | 342 |
+| 101 | 1100101 | 10202 | 401 |
+| 103 | 1100111 | 10211 | 403 |
+| 107 | 1101011 | 10222 | 412 |
+| 109 | 1101101 | 11001 | 414 |
+| 113 | 1110001 | 11012 | 423 |
+
+---
+
+## 7. Gap Analysis (Range 1-1000)
+
+Analysis of the 167 gaps ($B_n$) within the first 1000 integers reveals that prime gaps are not randomly distributed, but are restricted to a small "alphabet" of values.
+
+### The Gap Vocabulary
+| Gap Size | Binary | Frequency | Classification |
+| :--- | :--- | :--- | :--- |
+| **2** | `0010` | Very High | Twin Primes |
+| **4** | `0100` | Very High | Cousin Primes |
+| **6** | `0110` | Highest | Sexy Primes |
+| **8+** | `1000+` | Decreasing | Large Gaps |
+
+### The Binary Bit-Map (VId Perspective)
+When stacking the binary representations of all gaps, we see a non-random concentration of bits in specific vertical columns:
+
+| Bit Position | Frequency / Behavior | VId Interpretation |
+| :--- | :--- | :--- |
+| **$2^0$ (1s)** | Extremely Rare | Permanently 0 after $P_2=3$. |
+| **$2^1$ (2s)** | Very High | The "Pulse" of the prime sequence. |
+| **$2^2$ (4s)** | Moderate/High | The "Modifier" that shifts gaps between 2, 4, and 6. |
+| **$2^3$ (8s)** | Low | Triggered only during larger gap events. |
+
+### Synthesis: Filter vs. Shuffle
+Unlike a **VId Shuffle** (where bits are distributed evenly), the prime gaps show a **massive concentration** in the $2^1$ and $2^2$ positions. 
+
+**Conclusion:** This confirms that primes are the result of a **Filtering Process** (the Sieve of Eratosthenes). Removing multiples of 2 and 3 forces the gaps to synchronize into a quantized binary state (`0010` $\leftrightarrow$ `0100` $\leftrightarrow$ `0110`), creating the "Noise" observed in the Blue-Red dots chart.
