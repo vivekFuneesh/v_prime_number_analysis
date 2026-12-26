@@ -1,5 +1,5 @@
 # V_Prime_Number_Analysis (Vivek's Prime Number Analysis) 
-**© 2026 by Vivek Mangla**
+**Copyright CC-NC-SA-4.0 © 2026 by Vivek Mangla**
 
 Licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
